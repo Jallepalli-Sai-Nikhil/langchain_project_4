@@ -1,0 +1,1 @@
+"""Structured educational Q&A application."""
